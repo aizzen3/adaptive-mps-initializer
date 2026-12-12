@@ -17,6 +17,7 @@ dependencies = [
     "qiskit",
     "quimb",
     "matplotlib",
+    "pylatexenc",
 ]
 
 [tool.hatch.build.targets.wheel]
